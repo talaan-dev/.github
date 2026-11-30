@@ -14,7 +14,7 @@ database to install.
 - **Works with your tools:** checked against real Keycloak, SSSD, Gitea, Grafana, Authentik and
   Nextcloud; forward auth for API gateways; a web UI; an MCP server for AI assistants.
 - **Easy to move to and away from:** `talaan-migrate` brings OpenLDAP, 389-DS, FreeIPA and Active
-  Directory, with their password hashes, and takes everything out again.
+  Directory, with their password hashes (AD users set a new one), and takes everything out again.
 
 **[Documentation](https://talaan-dev.github.io/docs/)** ·
 [Quick start](https://talaan-dev.github.io/docs/guides/first-steps.html) ·
