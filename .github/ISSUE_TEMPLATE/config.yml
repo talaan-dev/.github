@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/talaan-dev/.github/blob/main/SECURITY.md
+    about: Please don't report security problems in public. Report them privately, as the security policy explains.
+  - name: Question or idea
+    url: https://github.com/talaan-dev/talaan/discussions
+    about: Ask in Discussions.
+  - name: Documentation
+    url: https://talaan-dev.github.io/docs/
+    about: Guides, configuration and known issues.
