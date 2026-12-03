@@ -1,0 +1,42 @@
+name: Bug
+description: Something doesn't work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Security problems don't go here:** report them privately, as the [security policy](https://github.com/talaan-dev/.github/blob/main/SECURITY.md) explains.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "`talaan --version`, the image tag, or the chart version."
+      placeholder: talaan 0.6.0, chart 0.7.0
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: How you run it
+      description: Container, Kubernetes (Helm), or a host; a single server or a cluster.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Commands, configuration (without secrets) and the smallest data that shows it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The relevant lines, with passwords, tokens and personal data removed.
+      render: text
