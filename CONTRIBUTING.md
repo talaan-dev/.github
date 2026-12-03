@@ -23,9 +23,10 @@ commands locally before opening a pull request.
 
 | Repository | Before you push |
 |---|---|
-| Rust crates (`talaan`, `talaan-core`, `talaan-ldap`, …) | `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings`, `cargo test --locked` |
+| Rust crates (`talaan-core`, `talaan-ldap`, …) | `cargo fmt --check`, `cargo clippy --locked --all-targets -- -D warnings`, `cargo test --locked` |
+| `talaan` (the server) | the same, plus each module on its own: `cargo clippy --locked --no-default-features --features <module> -- -D warnings` (CI loops over every module) |
 | `talaan-web-tailwind` | `npm ci --ignore-scripts`, `npm run lint`, `npm test`, `npm run e2e` |
-| `helm-charts` | `helm lint charts/talaan` and `helm template t charts/talaan`; CI also checks the chart's refusals |
+| `helm-charts` | `helm lint charts/talaan` and `helm template t charts/talaan`; CI also runs the scripts in `ci/` (config, NOTES, `--reuse-values` and promtool checks) and the chart's refusals |
 | `docs` | `python3 -I ci/check-links.py src`, `python3 -I ci/check-versions.py`, `python3 -I ci/commands.py --check`, then `mdbook build` |
 | `talaan-e2e` | the Rust checks above; its README explains the end-to-end and load tests |
 
