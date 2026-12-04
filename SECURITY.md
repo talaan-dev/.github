@@ -5,16 +5,14 @@ the Talaan server, its `talaan-*` crates, the Helm chart, the web UIs and the do
 
 ## Supported versions
 
-Security fixes go into the latest release only. Please upgrade to it before reporting, and tell us if
-the problem is still there.
+Security fixes go into the latest release. Please upgrade to it before reporting, and tell us if the
+problem is still there.
 
 | Version | Supported |
 |---|---|
-| Talaan 0.5.x (the latest patch release) and the Helm chart that ships it | ✅ |
-| Talaan 0.4 and older | ❌ upgrade to 0.5.x |
-
-When 0.6.0 is released, 0.6.x becomes the supported line, and 0.5.x gets fixes for High and Critical
-issues for 3 months after that.
+| Talaan 0.6.x (the latest patch release) and the Helm chart that ships it (0.7.x) | ✅ |
+| Talaan 0.5.x | High and Critical fixes only, until 4 March 2027 (3 months after 0.6.0) |
+| Talaan 0.4 and older | ❌ upgrade to 0.6.x |
 
 Published advisories, with what to do for each: [Security advisories](https://talaan-dev.github.io/docs/reference/security-advisories.html).
 
