@@ -11,7 +11,7 @@ body:
     attributes:
       label: Version
       description: "`talaan --version`, the image tag, or the chart version."
-      placeholder: talaan 0.6.0, chart 0.7.0
+      placeholder: "the output of `talaan --version`, and the chart version if you use Helm"
     validations:
       required: true
   - type: input
